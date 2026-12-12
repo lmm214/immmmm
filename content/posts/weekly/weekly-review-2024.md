@@ -398,7 +398,7 @@ feature: https://r2.immmmm.com/2024/11/SCR-20241123-peou.png.webp
 
 #### 12.Vercel 境内加速 CNAME
 
-`vercel.cdn.yt-blog.top` 全国测速绿色！效果及教程也可直接打开该网址查看（via [@Xalaok](https://memos.xalaok.top/m/98)）
+`vercel.cdn.fgx0.cn` 全国测速绿色！效果及教程也可直接打开该网址查看（via [@Xalaok](https://memos.xalaok.top/m/98)）
 
 #### 13.[DailyCheckIn](https://github.com/Sitoi/dailycheckin) 
 
